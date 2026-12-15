@@ -1,0 +1,5 @@
+image_id,caption_id,split,image_path,caption_en,caption_zh,scene_hint,source_file,source_record_index,source_image_path,translation_status,quality_flags,review_notes
+bridge_118,bridge_118__c01,demo,images/bridge_118.jpg,bridges are over a river with a boat in it .,多座桥梁横跨河流，河中有一艘船。,bridge,RSICD demo,1,,pending_human_review,demo_translation_not_human_reviewed,原始描述与图像细节需人工复核
+center_6,center_6__c01,demo,images/center_6.jpg,the round white building and some square buildings are enclosed by streets and red roof houses together with cars parked around .,圆形白色建筑和一些方形建筑被道路与红色屋顶房屋环绕，周围停放着车辆。,center,RSICD demo,2,,pending_human_review,demo_translation_not_human_reviewed,
+mediumresidential_255,mediumresidential_255__c01,demo,images/mediumresidential_255.jpg,some buildings and green trees are in a medium residential area .,中密度住宅区内分布着一些建筑和绿树。,mediumresidential,RSICD demo,3,,pending_human_review,demo_translation_not_human_reviewed,
+playground_35,playground_35__c01,demo,images/playground_35.jpg,red roof house next to a playground .,运动场旁有一座红色屋顶的房屋。,playground,RSICD demo,4,,pending_human_review,demo_translation_not_human_reviewed,

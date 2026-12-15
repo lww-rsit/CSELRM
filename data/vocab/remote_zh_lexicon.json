@@ -1,0 +1,30 @@
+{
+  "version": "remote-zh-lexicon-v2-draft",
+  "status": "candidate_terms_pending_human_review",
+  "description": "Seed lexicon for Chinese remote-sensing image-text retrieval. Candidate aliases are not automatically treated as unrestricted synonyms.",
+  "terms": [
+    {"canonical": "机场", "aliases": ["机场区域"], "english": ["airport"], "type": "scene", "source": "domain_seed"},
+    {"canonical": "港口", "aliases": ["港区"], "english": ["port"], "type": "scene", "source": "domain_seed"},
+    {"canonical": "住宅区", "aliases": ["居民区"], "english": ["residential area"], "type": "scene", "source": "domain_seed"},
+    {"canonical": "船舶", "aliases": ["船只", "船"], "verified_aliases": ["船只", "船"], "english": ["ship", "vessel"], "type": "object", "source": "domain_seed"},
+    {"canonical": "仓库", "aliases": [], "english": ["warehouse"], "type": "object", "source": "domain_seed"},
+    {"canonical": "集装箱", "aliases": ["货柜"], "english": ["container"], "type": "object", "source": "domain_seed"},
+    {"canonical": "储罐", "aliases": [], "english": ["storage tank"], "type": "object", "source": "domain_seed"},
+    {"canonical": "跑道", "aliases": [], "english": ["runway"], "type": "object", "source": "domain_seed"},
+    {"canonical": "桥梁", "aliases": ["桥"], "english": ["bridge"], "type": "object", "source": "domain_seed"},
+    {"canonical": "水体", "aliases": [], "english": ["water"], "type": "object", "source": "domain_seed"},
+    {"canonical": "河流", "aliases": [], "broader": "水体", "english": ["river"], "type": "object", "source": "domain_seed"},
+    {"canonical": "湖泊", "aliases": [], "broader": "水体", "english": ["lake"], "type": "object", "source": "domain_seed"},
+    {"canonical": "海域", "aliases": [], "broader": "水体", "english": ["sea"], "type": "object", "source": "domain_seed"},
+    {"canonical": "靠近", "aliases": ["邻近", "附近"], "english": ["near", "close to"], "type": "relation", "source": "domain_seed"},
+    {"canonical": "相邻", "aliases": ["毗邻"], "english": ["adjacent to"], "type": "relation", "source": "domain_seed"},
+    {"canonical": "位于旁边", "aliases": ["在旁边"], "english": ["beside", "next to"], "type": "relation", "source": "domain_seed"},
+    {"canonical": "两侧", "aliases": ["两边"], "english": ["both sides"], "type": "relation", "source": "domain_seed"},
+    {"canonical": "被环绕", "aliases": ["被围绕"], "english": ["surrounded by"], "type": "relation", "source": "domain_seed"},
+    {"canonical": "许多", "aliases": ["大量"], "english": ["many", "a lot of"], "type": "quantity", "source": "domain_seed"},
+    {"canonical": "若干", "aliases": ["几个"], "english": ["several", "some"], "type": "quantity", "source": "domain_seed"},
+    {"canonical": "白色", "aliases": [], "english": ["white"], "type": "attribute", "source": "domain_seed"},
+    {"canonical": "红色", "aliases": [], "english": ["red"], "type": "attribute", "source": "domain_seed"},
+    {"canonical": "绿色", "aliases": [], "english": ["green"], "type": "attribute", "source": "domain_seed"}
+  ]
+}

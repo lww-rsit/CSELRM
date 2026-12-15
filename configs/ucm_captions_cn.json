@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "model": {
+    "text_encoder": "bert-base-chinese",
+    "vision_encoder": "vit_b_16",
+    "projection_dim": 256,
+    "freeze_vision_backbone": false,
+    "freeze_text_backbone": false,
+    "max_length": 64,
+    "region_grid": 7,
+    "vision_pretrained": true,
+    "use_cqse": true,
+    "use_saf": true,
+    "use_lfgf": true,
+    "text_dim": 768,
+    "gate_hidden_dim": 256,
+    "text_fusion": "vector",
+    "visual_attention_dim": 256,
+    "visual_fusion": "full",
+    "cqse_synonyms": true,
+    "cqse_parsing": true,
+    "english_encoder": "bert-base-uncased"
+  },
+  "optimization": {
+    "epochs": 30,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "backbone_learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "temperature": 0.07,
+    "learn_temperature": true,
+    "deterministic": true,
+    "lambda_consistency": 0.1,
+    "lambda_english_aux": 0.05,
+    "use_english_aux": false,
+    "num_workers": 0,
+    "use_dcl": true,
+    "hard_negative_temperature": 0.07,
+    "alpha_zh": 1.0
+  },
+  "data": {
+    "image_root": "data/ucm_captions/images",
+    "annotations": "data/ucm_captions/annotations.csv",
+    "lexicon": "data/vocab/remote_zh_lexicon.json"
+  }
+}
